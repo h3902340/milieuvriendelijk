@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{page_title}}</title>
+    <meta name="description" content="{{page_description}}" />
+    <link rel="canonical" href="{{canonical}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{site_title}}" href="{{base}}/rss.xml" />
+    <link rel="stylesheet" href="{{base}}/assets/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="{{base}}/">
+          <span class="brand__title">{{site_title}}</span>
+          <span class="brand__tagline">{{site_description}}</span>
+        </a>
+        <nav class="nav" aria-label="Site">
+          <a href="{{base}}/">Home</a>
+          <a href="{{base}}/about/">About</a>
+          <a href="{{base}}/rss.xml">RSS</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container main">
+      {{content}}
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>
+          Built with Markdown. Generated locally into <code>dist/</code>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
